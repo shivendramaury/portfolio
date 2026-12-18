@@ -19,7 +19,7 @@ function Projects(){
         "EJS",
         "Bootstrap",
       ],
-      live: "https://staynest-3ooy.onrender.com/",
+      live: "https://staynest-2-ee5h.onrender.com/",
       github: "https://github.com/shivendramaury/StayNest",
     },
 
